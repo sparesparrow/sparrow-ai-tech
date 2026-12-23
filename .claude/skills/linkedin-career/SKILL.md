@@ -29,6 +29,8 @@ The five parts:
   - Masaryk University: coursework, *no degree awarded*.
   - CEH: syllabus studied, *exam not taken*.
   - English: C1. German: A1.
+  - Zoo Brno was 2025 only; never describe it as current.
+  - Never claim: trading experience; PostgreSQL or self-learning in mcp-prompts; Windows C++ beyond COM/MIDL at Thermo Fisher; production Azure; Terraform, FastAPI, Kubernetes, Vue or program evals.
   - Never round any of these up, in a CV, a cover letter or a recruiter form.
 - **Money.** Never state a rate or salary unless Vojtěch gave one in this conversation, or it's in the private tracker (see below). When a recruiter asks, draft a reply that asks for their budget, or leave a placeholder `[RATE?]` and flag it.
 - **Contact details.**
@@ -46,13 +48,13 @@ The five parts:
 | Pages that link the CV | `src/pages/index.astro`, `src/pages/case-studies.astro`, `src/pages/case-studies/*.astro`, `src/layouts/Layout.astro`, `src/layouts/CyberpunkLayout.astro` |
 | Old HTML CV | `sparesparrow/cv` (GitHub Pages `sparesparrow.github.io/cv`). It's older than the PDF; if it's linked anywhere, keep it consistent or point it at the PDF. |
 | LinkedIn profile | linkedin.com/in/sparesparrow. Bots get HTTP 999, so read it through the browser or from text the user pastes. |
-| Private tracker | A Google Sheet in Drive named **"Career tracker"**. It holds applications, recruiter threads, contacts, rate notes and the post calendar. Create it if it's missing (columns in `references/workflows.md`). It's private, so it never goes in the public repo. |
+| Private tracker | The Claude Doc **"Job search tracker"**: applications, recruiter threads, dates and history. It's private: never put its link or its contents in this repo. Update it only after an explicit yes, then read it back. Job mail, applications and tracker updates have their own skills (`job-inbox-check`, `job-application-help`, `job-tracker-sync`); use them when they are installed. |
 
 **Known inconsistencies.** Check them before quoting either source:
 - The **site's Resideo pages** (homepage, case-studies index, HIL case study) were brought into line with the CV's qualitative wording in October 2026, and client measurements were removed. Keep it that way: no exact client figures on the site, in posts or in applications unless Vojtěch says a specific number is cleared for publication.
 - The **old HTML CV** (`sparesparrow/cv`) carried stale phone numbers and an old LinkedIn URL. Treat `profile.md` as right and the old repo as suspect.
 
-**Known gap:** the CV's HTML/print source isn't committed anywhere; only the PDF is. The first time the CV content has to change, rebuild the source:
+**Known gap:** the CV's HTML/print source isn't committed here; only the PDF is. The text master, `Vojtech_Spacek_CV.md`, is on Vojtěch's computer, so start every content change there and say which copies are then out of date. If the print source is missing too, rebuild it:
 - Rebuild it as `cv-src/cv.html` in `sparrow-ai-tech`, matching the current layout and its blue/green/purple accents.
 - Print it to PDF with the pre-installed Chromium/Playwright (`page.pdf({format: 'A4', printBackground: true})`).
 - Check the result against the current PDF with `pdftotext`, and commit the source, so later edits are small diffs.
@@ -62,9 +64,9 @@ The five parts:
 Pick the lightest channel that does the job. Details, tool names and safety limits are in `references/channels.md`; read it before the first call on any channel.
 
 - **Drafts in chat**: always available, always the default.
-- **Gmail connector**: search recruiter mail and LinkedIn notification mail, and create reply *drafts*. It never sends.
+- **Gmail connector**: search recruiter mail and LinkedIn notification mail. It can also send, reply and forward, so never call those tools, or create a draft, without a yes to the exact text.
 - **Zapier → LinkedIn** (`LinkedInCLIAPI`): publishes approved posts to the personal profile. It can't read the feed or messages.
-- **Google Calendar / Drive**: posting slots as calendar events, and the Career tracker sheet.
+- **Google Calendar**: posting slots as calendar events, each after his yes.
 - **Claude in Chrome**, or a **Playwright MCP** browser on Vojtěch's machine, logged in as him. Use it for things only the LinkedIn UI can do:
   - reading the inbox and job offers;
   - editing profile sections;
@@ -116,7 +118,7 @@ Each one is summarised here; the step-by-step versions, templates and checklists
 1. Extract the role's requirements.
 2. Map each one to concrete CV evidence: the role, plus a bullet or project.
 3. List the gaps honestly.
-4. Write a short cover note (structure in `references/writing.md`) and the answers to any form questions, using only profile facts.
+4. Fill in short factual fields from profile facts. For free-text questions, give the facts, evidence and gaps, and let him write the answer; then check it. For a cover note, give an outline; write a full draft (structure in `references/writing.md`) only when he asks, and never where the employer screens for AI text.
 5. Attach the CV PDF: the live file, or the repo copy if uploading.
 6. Show everything, submit after a yes, and log it in the tracker with a follow-up date.
 

@@ -9,7 +9,7 @@ Purpose: recruiter email, LinkedIn notification email (InMail, job alerts, "X se
   - LinkedIn mail: `from:(linkedin.com) newer_than:14d`, and more narrowly `from:(jobs-noreply@linkedin.com OR inmail-hit-reply@linkedin.com OR messages-noreply@linkedin.com)`
   - Recruiter mail, English: `newer_than:30d (job OR position OR opportunity OR contract OR "your profile" OR B2B)`
   - Recruiter mail, Czech: `newer_than:30d (pozice OR nabídka OR příležitost OR spolupráce OR projekt OR IČO)`
-- Reply: `mcp__Gmail__create_draft`, with the thread id, so the draft lands in the thread. **This connector has no send tool. That's intended: he sends from Gmail himself.**
+- Reply: show the text in chat first. After his yes, `mcp__Gmail__create_draft` with the thread id puts it in the thread. **The connector also has `send_message`, `reply` and `forward`. Never call them without an explicit yes to that exact text and recipient.**
 - Labels: create or apply `Career/Offers`, `Career/Applied` and `Career/Declined` so the inbox mirrors the tracker. Labelling is reversible, so it's fine without asking. Trashing or marking as spam is not: ask first.
 - LinkedIn notification emails contain a preview only. To read the full message or reply in LinkedIn chat, use the browser.
 
@@ -35,7 +35,7 @@ Scheduling:
 
 ## Google Calendar / Google Drive
 - Calendar: one event per approved post slot (30 min, description = post text + tracker row link), so he sees the plan next to his meetings. Use `mcp__Google_Calendar__create_event`, and `list_events` to avoid clashing with interviews.
-- Drive: the **Career tracker** Google Sheet. Find it with `mcp__Google_Drive__search_files` (name "Career tracker"). If it doesn't exist, create it with the tabs and columns from `workflows.md`, and edit it through the `google-workspace` skill. It's private; never share it or copy it into the public repo.
+- Tracker: the private Claude Doc "Job search tracker" (workflows.md, section 7), through the Claude Docs connector. Don't create a tracker in Drive.
 
 ## Browser on Vojtěch's machine: Claude in Chrome or a Playwright MCP
 Purpose: whatever only the LinkedIn UI offers:

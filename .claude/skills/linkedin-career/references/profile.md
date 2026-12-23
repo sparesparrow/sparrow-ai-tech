@@ -1,6 +1,6 @@
 # Canonical profile — Vojtěch Špaček (sparesparrow)
 
-Mirrors the live CV (October 2026, 4 pages): https://sparesparrow.github.io/sparrow-ai-tech/cv/Vojtech_Spacek_CV.pdf
+Mirrors the live CV (November 2026, 2 pages): https://sparesparrow.github.io/sparrow-ai-tech/cv/Vojtech_Spacek_CV.pdf
 When this file and the PDF disagree, the PDF wins until Vojtěch confirms otherwise. Then fix both, and the site and LinkedIn with them.
 
 ## Identity & contact
@@ -10,8 +10,8 @@ When this file and the PDF disagree, the PDF wins until Vojtěch confirms otherw
 - Also: citadela-resort.cz (client site he built) · x.com/spare23sparrow · YouTube: Czech AI-narrated audiobook of Mises' *Human Action*
 
 ## Headline
-Senior C++ & Python Engineer · AI/LLM Integration (MCP) · Safety-Critical Embedded & HIL Verification
-Tagline: Pragmatic Programmer, Creative Problem Solver · Cybersecurity & Linux specialist
+Senior C++ Engineer (Embedded / Real-Time / Safety-Critical / Linux) · AI/LLM Integration (MCP)
+Tagline: From the microcontroller to the LLM agent: I have shipped every layer in between.
 
 ## Summary (source for the LinkedIn About section)
 Senior C++ and Python engineer working on embedded, real-time and safety-critical systems:
@@ -30,9 +30,9 @@ He brings agentic-AI tooling built on the Model Context Protocol into regulated 
 ## Availability & terms
 - Engagement: independent contractor (Czech IČO, B2B). Brno on-site, hybrid or remote; open to relocation.
 - Work permit: EU citizen (CZ), so none is needed in the EU/EEA; eligible for a Swiss B permit.
-- Languages: Czech (native), Slovak (native), English (C1), German (A1).
+- Languages: Czech (native), Slovak (native), English (C1; the CV says "fluent"), German (A1), Polish (elementary).
 - Free since 10/2026 (the Resideo contract ended 09/2026). Confirm current availability with him before promising a start date.
-- Rate: **not stored here** (this file is public). Look in the private Career tracker, or ask.
+- Rate: **not stored here** (this file is public). Look in the private tracker, or ask.
 
 ## Core skills
 - Programming: C++17/20 and Python (senior); C# and JavaScript/TypeScript (medior); Rust and Qt/QML (working knowledge).
@@ -59,12 +59,18 @@ He brings agentic-AI tooling built on the Model Context Protocol into regulated 
 - **Confidential boundary:** say nothing beyond these bullets. No product or firmware names, defect specifics, internal tool names or screenshots. The public case study at `/case-studies/hil-verification` is the furthest the story goes.
 
 ### Citadela Resort, freelance client project · 08/2026 – 09/2026
+On the website, not on the two-page CV.
 **Full-stack Developer (Next.js, TypeScript)**: website and booking back end for a private villa rental business near Brno, live at citadela-resort.cz.
 - Bilingual CZ/EN Next.js 15 site, with translation dictionaries type-checked against each other. Single-unit booking model; inquiries go to PostgreSQL via Prisma.
 - Booking.com integration without a public API: inbound iCal sync, an outbound iCal feed and affiliate deep links. Transactional booking confirmation prevents double-selling.
 - NFC door access and e-scooter rental: Ed25519-signed reader requests, replay protection, fail-closed decisions, an audit log with GDPR retention.
 - Brand identity (logo suite, brand book, poster). Deployed on Vercel with Neon Postgres; CI runs typecheck, tests, build and signed-reader checks.
 - Repo: github.com/sparesparrow/citadela
+
+### Zoo Brno, public institution · 2025
+**IT Administrator and Information Systems Referent (ISVS)**. 2025 only; never "current".
+- Security audits and vulnerability assessments (Nmap, Shodan) under NIS2 / ZoKB; incident reports for management.
+- Secured the network, internal AD domain, VPN and public websites; Linux administration with Python/Bash automation.
 
 ### Thermo Fisher Scientific, Ixperta contractor · 2023 – 2024
 **Software Developer (C++)**: electron-microscopy software for operating detector hardware and acquiring images.
@@ -86,7 +92,8 @@ He brings agentic-AI tooling built on the Model Context Protocol into regulated 
 - DNS resolution and caching, domain categorisation. Suricata and nftables integration with PostgreSQL log aggregation.
 - ipmon, a C++20 Netlink daemon that keeps nftables in step with address changes. Rewrote the Perl reporter_log in C++. TypeScript config generator. Perl test framework.
 
-### Self-employed, IT services
+### Self-employed, IT services · 2016 – 2020
+On the website, not on the two-page CV.
 B2C IT support, hardware retail and security consulting. B2B CI/CD pipelines and Linux server administration.
 
 ### IBM · 2014 – 2016
