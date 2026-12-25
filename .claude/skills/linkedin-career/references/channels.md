@@ -24,20 +24,22 @@ First-time setup:
 
 Publishing:
 - Inspect the action's schema with `tool_name`. Pass the approved text verbatim, plus the link (the site case study, repo, etc.) and visibility `anyone` unless he says otherwise.
-- `execute_zapier_write_action`. Record the returned post URL/id in the tracker row and mark the row `posted`.
+- `execute_zapier_write_action`. Give him the returned post URL/id, and propose adding it to the calendar event with `Status: posted`.
 - Once a post is published, an edit means LinkedIn's UI (browser) or a deletion. Get the text right before posting.
 
 Scheduling:
-- Each approved post is a tracker row with `status=approved` and a slot, plus a Google Calendar event "LinkedIn post: <title>".
+- Each approved post is one Google Calendar event "LinkedIn post: <title>" at its slot. The description starts with `Status: approved`, then has the exact text. That event is the only place the post is stored; the tracker has no posts section.
 - The post can then be published in one of two ways:
-  - **(a)** Vojtěch says "publish today's post" and you run Zapier for that row;
-  - **(b)** a scheduled task (Claude Code `create_trigger` / Cowork scheduled task, with the Zapier connector granted) runs at each slot. It publishes only the row with that slot and `status=approved`, posts the exact stored text, and never rewrites it.
+  - **(a)** Vojtěch says "publish today's post" and you run Zapier for that event;
+  - **(b)** a scheduled task (Claude Code `create_trigger` / Cowork scheduled task, with the Zapier connector granted) runs at each slot. It publishes only the event at that slot with `Status: approved`, posts the exact stored text, and never rewrites it.
 
 ## Google Calendar / Google Drive
-- Calendar: one event per approved post slot (30 min, description = post text + tracker row link), so he sees the plan next to his meetings. Use `mcp__Google_Calendar__create_event`, and `list_events` to avoid clashing with interviews.
+- Calendar: one event per approved post slot (30 min, description = status + post text), so he sees the plan next to his meetings. Creating or changing an event needs a yes. Use `mcp__Google_Calendar__create_event`, and `list_events` to avoid clashing with interviews.
 - Tracker: the private Claude Doc "Job search tracker" (workflows.md, section 7), through the Claude Docs connector. Don't create a tracker in Drive.
 
 ## Browser on Vojtěch's machine: Claude in Chrome or a Playwright MCP
+This is also the only way to read ProtonMail. If the browser isn't available, report LinkedIn and ProtonMail as "not read".
+
 Purpose: whatever only the LinkedIn UI offers:
 - reading the inbox and the full job posts;
 - editing profile sections;
@@ -52,8 +54,8 @@ LinkedIn restricts automation and can restrict accounts that behave like bots. T
 - **He logs in.** Never type or store his password, 2FA codes or recovery details. If you hit a login wall, CAPTCHA or "verify it's you" page, stop and hand over.
 - **Human pace, small volume.** Open what the task needs, one page at a time, with no background crawling. Per session, no more than a few dozen profile or job page views, and no bulk invites, bulk messages, auto-likes or auto-comments.
 - **Read with snapshots, not scraping.** Take the visible text you need; don't harvest other people's profiles into files.
-- **Every submit is a checkpoint.** Before you click Send, Post, Submit application, Connect or Save on a profile section, show him what will be sent and to whom, then wait for a yes. Afterwards, confirm with a snapshot that it went through.
-- **File uploads:** upload the CV from the repo copy (`public/cv/Vojtech_Spacek_CV.pdf`), or from a download of the live URL. Check the file is the current one (see `scripts/check_cv_live.py`).
+- **Every submit is a checkpoint.** Before you click Send, Post, Submit application, Connect or Save on a profile section, upload a file or tick a consent box, show him what will be sent and to whom, then wait for a yes. Afterwards, confirm with a snapshot that it went through.
+- **File uploads:** each file needs its own yes. Upload the CV from the repo copy (`public/cv/Vojtech_Spacek_CV.pdf`), or from a download of the live URL. Check the file is the current one (see `scripts/check_cv_live.py`).
 
 Useful LinkedIn URLs (logged in):
 - Messaging: `https://www.linkedin.com/messaging/`

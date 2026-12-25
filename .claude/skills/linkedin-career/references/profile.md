@@ -42,9 +42,11 @@ He brings agentic-AI tooling built on the Model Context Protocol into regulated 
 - AI/LLM: MCP servers, agentic workflows, tool calling, RAG, prompt engineering, LLM provider APIs. Techniques: zero/few-shot, prompt caching, structured outputs, encapsulated agents, multimodal routing, multi-agent workflows with a human in the loop.
 - Build & delivery: Conan, Clang cross-compilation, Docker, TeamCity, GitLab CI, Jenkins, GitHub Actions.
 
-## Experience (newest first; titles and dates exactly as on the CV)
+## Experience (newest first)
+Titles and years follow the CV. *(site)* marks a detail that is on the website but not on the two-page CV; *(neither)* is on neither, so confirm it with him before using it.
 
-### Resideo (Ademco), CoolPeople contractor · 01/2026 – 09/2026
+### Resideo (Ademco), CoolPeople contractor · 2026
+*(site)* Months: 01/2026 – 09/2026.
 **Test Automation Engineer (Python, C#)**: HIL verification of a safety-certified two-stage gas furnace ignition controller. Sole owner of the verification test suite and of the automated bench that drives it.
 - Python Arrange/Act/Assert validation pipeline of independent gates: preconditions, stimulus timing, state sequence, alarms, signal history, cross-layer consistency, timer accuracy, requirement traceability.
 - Data-driven generator that expands a YAML catalogue of the full state/event/transition model into an executable test suite.
@@ -52,8 +54,8 @@ He brings agentic-AI tooling built on the Model Context Protocol into regulated 
 - Correlated JSONL timeline of every instrument command, signal edge and bus message, for root-cause analysis.
 - Closed a critical coverage gap (stimulus windows were never measured). Fixed a long-hidden leaked USB handle that had been misreported as a hardware fault.
 - Found numerous firmware and harness defects from the C/C++ sources, each with a standalone reproduction script.
-- Unattended nightly bench pipeline: locking, crash recovery, result journalling, Excel evidence workbooks, bilingual HTML dashboards, Mermaid failure graphs. Report generation became dramatically faster.
-- Migrated a C#/.NET WinForms serial-bus monitor into version control and made its build a single command.
+- Unattended nightly bench pipeline: locking, crash recovery, result journalling, Excel evidence workbooks, bilingual HTML dashboards, Mermaid failure graphs. Report generation became dramatically faster *(site)*.
+- Migrated a C#/.NET WinForms serial-bus monitor into version control and made its build a single command *(site)*.
 - Agentic AI harness (agents, skills, prompt workflows, policy hooks, MCP servers), adopted as part of daily delivery.
 - End-to-end delivery: traceability, issues, PR workflow, Conan packaging, CI, monthly client reporting.
 - **Confidential boundary:** say nothing beyond these bullets. No product or firmware names, defect specifics, internal tool names or screenshots. The public case study at `/case-studies/hil-verification` is the furthest the story goes.
@@ -76,8 +78,8 @@ On the website, not on the two-page CV.
 **Software Developer (C++)**: electron-microscopy software for operating detector hardware and acquiring images.
 - Server-side C++ with HALs and COM/MIDL IPC on Windows. Embedded software for FPGA-based hardware over gRPC (C++/Python on Linux).
 - Backend of a C#/WPF image-processing app (COM/MIDL IPC to the HAL, graceful degradation).
-- Built vscode-automation, a VS Code extension integrating TICS code-quality analysis with the OpenAI API for automated violation detection and remediation (TypeScript).
-- Led GitHub Copilot best-practice sessions; presented bi-weekly sprint demos, including the final demo of the innovation sprint.
+- Built vscode-automation, a VS Code extension integrating TICS code-quality analysis with the OpenAI API to detect violations and propose fixes (TypeScript).
+- Led GitHub Copilot best-practice sessions; presented bi-weekly sprint demos. Final demo of the innovation sprint *(neither)*.
 
 ### Honeywell · 2022 – 2023
 **Software Engineer II**: Onboard Maintenance System that monitors aircraft condition and diagnoses issues during flight.
@@ -89,17 +91,19 @@ On the website, not on the two-page CV.
 ### Trusted Network Solutions (Kernun Adaptive Firewall) · 2020 – 2022
 **Application Developer**
 - C++ HTTP/HTTPS forward proxy on Linux: TLS inspection, OCSP, Kerberos auth, LDAP lookup, CA and client-certificate management, modular daemon design.
-- DNS resolution and caching, domain categorisation. Suricata and nftables integration with PostgreSQL log aggregation.
-- ipmon, a C++20 Netlink daemon that keeps nftables in step with address changes. Rewrote the Perl reporter_log in C++. TypeScript config generator. Perl test framework.
+- DNS resolution and caching, domain categorisation *(neither)*. Suricata and nftables integration with PostgreSQL log aggregation.
+- ipmon, a C++20 Netlink daemon that keeps nftables in step with address changes. Rewrote the Perl reporter_log in C++. TypeScript config generator *(neither)*. Perl test framework.
 
 ### Self-employed, IT services · 2016 – 2020
 On the website, not on the two-page CV.
 B2C IT support, hardware retail and security consulting. B2B CI/CD pipelines and Linux server administration.
 
 ### IBM · 2014 – 2016
-**Automation Developer & IT Systems Specialist**: automation app replacing manual ticketing and server administration (Bash, PowerShell, JavaScript) with state-driven workflows; Unix/Windows production monitoring; Active Directory, VMware.
+**Automation Developer** (the site adds "IT Systems Specialist"): automation app replacing manual ticketing and server administration (Bash, PowerShell, JavaScript) with state-driven workflows; Unix/Windows production monitoring; Active Directory, VMware.
 
 ## Selected open source (all public, safe to post about)
+On the two-page CV: MCP-Prompts, mcp-prompts-rs, MIA, human-action, ipmon, rust-network-mgr and sparetools. The others are not. A repo's stack is a fact about the repo: FastAPI in MIA or github-events is never a skill to claim.
+
 | Project | One-liner | Link |
 |---|---|---|
 | MCP-Prompts | MCP server for prompt templates. Hexagonal design with memory, file and AWS storage adapters; Docker; AWS CDK/Lambda. Published on npm and Docker Hub; listed on Glama, MCP Market and AIBASE. Rust reimplementation: mcp-prompts-rs. | github.com/sparesparrow/mcp-prompts |
